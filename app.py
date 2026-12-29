@@ -15,8 +15,10 @@ st.markdown("""
 .stApp {background:linear-gradient(135deg,#071a2b,#0d3440,#1b1f4a); background-size:300% 300%;
         animation:drift 16s ease infinite; color:#eaf6f6;}
 .stApp h1, .stApp p, .stApp label {font-family:'Sora',sans-serif; color:#eaf6f6;}
-.stApp button p {color:inherit;}
-.stApp button[kind="secondary"] {color:#071a2b;}
+.stApp .stButton button {background:#3ce0c5; border:2px solid #3ce0c5; color:#071a2b;}
+.stApp .stButton button:hover, .stApp .stButton button:active {background:#ffd166; border-color:#ffd166; color:#071a2b;}
+.stApp .stButton button:focus-visible {outline:3px solid #fff; outline-offset:2px; color:#071a2b;}
+.stApp .stButton button p {color:#071a2b; font-weight:700;}
 header[data-testid="stHeader"] {background:transparent;}
 .lock {font-size:4rem; text-align:center; animation:float 3s ease-in-out infinite;}
 .vault {font:600 1.6rem 'JetBrains Mono',monospace; text-align:center; word-break:break-all;
